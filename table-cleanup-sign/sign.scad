@@ -93,7 +93,10 @@ module raised_details() {
     translate([3.95, h+0.65]) glint(1.9, 0.47);
 }
 
-color("#f5edde") linear_extrude(height = plate_thickness)
-    union() { plaque_face(); tongue(); }
-color("#164c4c") translate([0, 0, plate_thickness - join_overlap])
-    linear_extrude(height = relief_height + join_overlap) raised_details();
+// One filament forms both the plaque and the raised outlines.
+color("#80AA9C") union() {
+    linear_extrude(height = plate_thickness)
+        union() { plaque_face(); tongue(); }
+    translate([0, 0, plate_thickness - join_overlap])
+        linear_extrude(height = relief_height + join_overlap) raised_details();
+}

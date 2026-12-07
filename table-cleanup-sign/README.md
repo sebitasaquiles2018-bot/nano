@@ -1,19 +1,17 @@
 # Table cleanup sign
 
-![Assembled cream sign with dark teal outline lettering and stand](preview.png)
+![Single-color tabletop sign with raised hollow lettering in a matching stand](preview.png)
 
-The lowercase letters have 1 mm raised walls around open channels. The plaque forms the floor of each channel. The sign slides into a separate rounded stand and leans back 9°.
+The lowercase letters have 1 mm thick outlines that rise 1.2 mm above the plaque. Light catches the rims and casts shadows into the open channels, so the words read in a single filament color. The sign slides into a separate rounded stand and leans back 9°.
 
-## Print
+## Print on a QIDI Q1 Pro
 
 | File | Size in millimeters | Bed orientation |
 | --- | --- | --- |
 | [Sign](sign.stl) | 186 × 85 × 4.4, including the tongue | Flat back down, letters facing up |
 | [Stand](stand.stl) | 128 × 52 × 17 | Flat base down, slot facing up |
 
-Import each STL in millimeters at 100% scale. Both files are already in print orientation. A 0.4 mm nozzle and 0.20 mm layers work for both parts with supports off.
-
-For the colors shown, start the plaque in cream. In the slicer preview, set a filament change on the first layer that prints only the lettering, frame and sparkles. The solid face ends at 3.20 mm. With uniform 0.20 mm layers including the first layer, the first accent layer finishes at 3.40 mm. Print the stand in the accent color.
+In QIDIStudio, select the QIDI Q1 Pro with a 0.4 mm nozzle and the `0.20mm Standard @Q1 Pro` process. Import both STLs at 100% in millimeters. Place the stand behind the flat plaque on the same build plate, leaving a gap between the parts. Keep the supplied orientations, assign the loaded filament to both parts and leave supports off. One spool prints the whole assembly.
 
 ## Assemble
 
